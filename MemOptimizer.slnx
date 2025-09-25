@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MemOptimizer/MemOptimizer.vcxproj" Id="3da05a32-c39b-454e-8ab7-fab8ff7316e9" />
+</Solution>
